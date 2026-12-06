@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { NavLink, Outlet } from 'react-router-dom'
+import logo from '../assets/Black White Minimalist Elegant Monogram Initial Logo.png'
 import ThemeToggle from './ThemeToggle'
 
 function Layout() {
@@ -23,9 +24,9 @@ function Layout() {
         <div className="flex items-center justify-between gap-4">
           <NavLink to="/" className="brand" end>
             <img
-              src="/assets/projects/Black White Minimalist Elegant Monogram Initial Logo.png"
+              src={logo}
               alt="Coby Shelton Logo"
-              className="h-8 w-8"
+              className="h-8 w-8 object-contain"
             /> 
           </NavLink>
           <div className="flex items-center gap-4">
