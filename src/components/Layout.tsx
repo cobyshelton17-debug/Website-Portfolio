@@ -18,11 +18,15 @@ function Layout() {
   }, [menuOpen])
 
   return (
-    <div className="flex min-h-svh flex-col max-w-[60rem] mx-auto px-6">
+    <div className="flex min-h-svh flex-col max-w-240 mx-auto px-6">
       <header className="border-b border-line py-6">
         <div className="flex items-center justify-between gap-4">
           <NavLink to="/" className="brand" end>
-            Coby Shelton
+            <img
+              src="/assets/projects/Black White Minimalist Elegant Monogram Initial Logo.png"
+              alt="Coby Shelton Logo"
+              className="h-8 w-8"
+            /> 
           </NavLink>
           <div className="flex items-center gap-4">
             <nav className="hidden items-center gap-6 md:flex">

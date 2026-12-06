@@ -35,11 +35,11 @@ function Home() {
       <Reveal>
         <section id="about" className="scroll-mt-8">
           <h2 className="mb-10 text-center text-3xl text-ink">About Me</h2>
-          <div className="mx-auto flex max-w-[44rem] flex-col items-center gap-6 text-center">
+          <div className="mx-auto flex max-w-176 flex-col items-center gap-6 text-center">
             <img
               src= {aboutImg}
               alt="Portrait of Coby Shelton"
-              className="about-photo h-[12.5rem] w-[12.5rem] rounded-full object-cover"
+              className="about-photo h-50 w-50 rounded-full object-cover"
             />
             <p>
               I'm a software developer who enjoys turning ideas into
